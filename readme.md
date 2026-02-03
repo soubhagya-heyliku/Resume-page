@@ -1,0 +1,1 @@
+In the body, I created three main semantic sections: header, section & footer. The header contains my name &professional title. The section includes about me, skills, experience, projects & education. The footer contains contact information and copyright details.
